@@ -66,7 +66,7 @@ http://gwtmaterialdesign.github.io/gwt-material-demo/2.0-SNAPSHOT/#!gettingstart
 
 
 ## Errai 4.0 Documentation
-You can browse GMD Getting started guide here.
+You can browse ErraiGetting started guide here.
 http://erraiframework.org/getting-started/index.html#SetupPage
 
 
